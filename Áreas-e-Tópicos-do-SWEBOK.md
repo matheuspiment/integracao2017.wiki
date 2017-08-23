@@ -1,3 +1,7 @@
+# Áreas e Tópicos do SWEBOK
+
+Definição das áreas de conhecimento do SWEBOK e dos tópicos de cada uma delas a serem empregados na classificação do conteúdo do Projeto Pedagógico (PP).
+
 ## 1. Requisitos de Software
 1. Fundamentos de Requisitos de Software  
 1.1. Definição de Requisitos de Software
