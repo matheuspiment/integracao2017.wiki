@@ -163,13 +163,124 @@ Definição das áreas de conhecimento do SWEBOK e dos tópicos de cada uma dela
 
 ## 8. Processo de Engenharia de Software
 
-## 9. Modelos e Métodos de Engenharia de Software
+## 9. Modelos e Métodos de Engenharia de Software  
+1. Modelagem  
+1.1. Princípios de modelagem  
+1.2. Propriedades e Expressão dos Modelos  
+1.3. Sintaxe, semântica e pragmática  
+1.4. Condições prévias, pós-condições e invariantes  
+2. Tipos de modelos  
+2.1. Modelagem de informação  
+2.2. Modelagem comportamental  
+2.3. Modelagem de Estrutura  
+3. Análise dos modelos  
+3.1. Analisando a Conclusão  
+3.2. Analisando para Consistência  
+3.3. Analisando a correção  
+3.4. Traçabilidade  
+3.5. Análise de Interação  
+4. Métodos de Engenharia de Software  
+4.1. Métodos Heurísticos  
+4.2. Métodos formais  
+4.3. Métodos de Prototipagem  
+4.4. Métodos ágeis  
 
-## 10. Qualidade de Software
+## 10. Qualidade de Software  
+1. Fundamentos de qualidade do software  
+1.1. Engenharia de Software Cultura e Ética  
+1.2. Valor e Custos de Qualidade  
+1.3. Modelos e características de qualidade  
+1.4. Melhoria da qualidade do software  
+1.5. Software Safety  
+2. Processos de gerenciamento de qualidade de software  
+2.1. Garantia de qualidade do software  
+2.2. Verificação e Validação  
+2.3. Comentários e auditorias  
+3. Considerações Práticas  
+3.1. Requisitos de qualidade do software  
+3.2. Caracterização de defeito  
+3.3. Técnicas de gerenciamento de qualidade de software  
+3.4. Medição de qualidade do software  
+4. Ferramentas de qualidade de software  
 
-## 11. Prática Profissional de Engenharia de Software
+## 11. Prática Profissional de Engenharia de Software  
+1. Profissionalismo  
+1.1. Acreditação, Certificação e Licenciamento  
+1.2. Códigos de Ética e Conduta Profissional  
+1.3. Natureza e Papel das Sociedades Profissionais  
+1.4. Natureza e papel dos padrões de engenharia de software  
+1.5. Impacto econômico do software  
+1.6. Contratos de Emprego  
+1.7. Questões legais  
+1.8. Documentação  
+1.9. Análise de tradeoff  
+2. Dinâmica de grupos e psicologia  
+2.1. Dinâmica do Trabalho em Equipes / Grupos  
+2.2. Cognição individual  
+2.3. Lidar com a complexidade do problema  
+2.4. Interagindo com as partes interessadas  
+2.5. Lidando com incerteza e ambiguidade  
+2.6. Lidar com ambientes multiculturais  
+3. Habilidades de comunicação  
+3.1. Leitura, compreensão e resumo  
+3.2. Escrevendo  
+3.3. Comunicação de equipe e grupo  
+3.4. Habilidades de Apresentação  
 
-## 12. Economia de Engenharia de Software
+## 12. Economia de Engenharia de Software  
+1. Fundamentos de economia de engenharia de software  
+1.1. Finanças  
+1.2. Contabilidade  
+1.3. Controlando  
+1.4. Fluxo de caixa  
+1.5. Processo de tomada de decisão  
+1.6. Avaliação  
+1.7. Inflação  
+1.8. Depreciação  
+1.9. Tributação  
+1.10. Tempo-Valor do dinheiro  
+1.11. Eficiência  
+1.12. Eficácia  
+1.13. Produtividade  
+2. Ciclo de vida Economia  
+2.1. Produto  
+2.2. Projeto  
+2.3. Programa  
+2.4. Carteira  
+2.5. Ciclo de vida do produto  
+2.6. Ciclo de vida do projeto  
+2.7. Propostas  
+2.8. Decisões de investimento  
+2.9. Horizonte de planejamento  
+2.10. Preço e preços  
+2.11. Custo e Custeio  
+2.12. Medição de desempenho  
+2.13. Gerenciamento de Valor Ganhos  
+2.14. Decisões de cessão  
+2.15. Decisões de substituição e aposentadoria  
+3. Risco e Incerteza  
+3.1. Metas, estimativas e planos  
+3.2. Técnicas de estimativa  
+3.3. Abordando a Incerteza  
+3.4. Priorização  
+3.5. Decisões sob risco  
+3.6. Decisões sob Incerteza  
+4. Métodos de análise econômica  
+4.1. Análise de decisão com fins lucrativos  
+4.2. Taxa mínima aceitável de retorno  
+4.3. Retorno do investimento  
+4.4. Retorno do capital empregado  
+4.5. Análise custo-benefício  
+4.6. Análise de custo-efetividade  
+4.7. Análise de ruptura  
+4.8. Caso comercial  
+4.9. Avaliação de Atributos Múltiplos  
+4.10. Análise de Otimização  
+5. Considerações práticas  
+5.1. O princípio "bom o suficiente"  
+5.2. Economia livre de fricção  
+5.3. Ecossistemas  
+5.4. Subcontratação e Deslocação  
 
 ## 13 Fundamentos da Computação
 1. Técnicas de resolução de problemas  
