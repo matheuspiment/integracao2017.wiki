@@ -281,7 +281,7 @@ Definição das áreas de conhecimento do SWEBOK e dos tópicos de cada uma dela
 9. Precisão numérica, precisão e erros  
 10. Teoria dos números  
 10.1. Divisibilidade  
-10.2. Prime Number, GCD  
+10.2. Número primo, GCD  
 11. Estruturas algébricas  
 11.1. Grupo  
 11.2. argolas
