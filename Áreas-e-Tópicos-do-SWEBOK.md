@@ -261,9 +261,9 @@ Definição das áreas de conhecimento do SWEBOK e dos tópicos de cada uma dela
 17.5. Construa Segurança no Processo de Engenharia de Software  
 17.6. Diretrizes de segurança do software  
 ## 14 Fundamentos Matemáticos
-1. Definir, Relações, Funções  
+1. Definição, Relações, Funções  
 1.1. Definir Operações  
-1.2. Propriedades do Set  
+1.2. Propriedades do Conjunto
 1.3. Relação e Função  
 2. Lógica básica  
 2.1. Lógica proposicional  
