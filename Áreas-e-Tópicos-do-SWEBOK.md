@@ -117,7 +117,6 @@ Definição das áreas de conhecimento do SWEBOK e dos tópicos de cada uma dela
 17.4. Segurança de teste de Software  
 17.5. Construa Segurança no Processo de Engenharia de Software  
 17.6. Diretrizes de segurança do software  
-Matriz de Tópicos vs. Material de Referência 
 ## 14 Fundamentos Matemáticos
 
 ## 15 Fundamentos da Engenharia
