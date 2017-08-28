@@ -155,13 +155,108 @@ Definição das áreas de conhecimento do SWEBOK e dos tópicos de cada uma dela
 6.1. Suporte a ferramentas de teste  
 6.2. Categorias de ferramentas  
 
-## 5. Manutenção de Software
+## 5. Manutenção de Software  
+1. Fundamentos de Manutenção de Software  
+1.1. Definições e terminologia  
+1.2. Natureza da manutenção  
+1.3. Necessidade de Manutenção  
+1.4. Maioria dos custos de manutenção  
+1.5. Evolução do software  
+1.6. Categorias de manutenção  
+2. Problemas importantes na manutenção do software  
+2.1. Questões técnicas  
+2.2. Problemas de gerenciamento  
+2.3. Estimativa de custo de manutenção  
+2.4. Medição de manutenção do software  
+3. Processo de manutenção  
+3.1. Processos de manutenção  
+3.2. Atividades de manutenção  
+4. Técnicas de manutenção  
+4.1. Compreensão do Programa  
+4.2. Reengenharia  
+4.3. Engenharia Reversa  
+4.4. Migração  
+4.5. Aposentadoria  
 
 ## 6. Gerência de Configuração de Software
+1. Gerenciamento do Processo   
+1.1. Contexto organizacional para Gerenciamento da configuração  
+1.2. Restrições e orientação para o processo Gerenciamento da configuração  
+1.3. Planejando o Gerenciamento da configuração  
+1.4. Plano Gerenciamento da configuração  
+1.5. Vigilância do Gerenciamento de Configuração de Software   
+2. Identificação da Configuração do Software   
+2.1. Identificando itens a serem controlados   
+2.2. Biblioteca de Software  
+3. Controle de Configuração de Software  
+3.1. Solicitando, avaliando e aprovando alterações de software  
+3.2. Implementando Alterações de Software  
+3.3. Desvios e renúncias  
+4. Contabilidade do estado da configuração do software  
+4.1. Informações de Status da Configuração do Software  
+4.2. Relatório de Status da Configuração do Software  
+5. Auditoria de Configuração de Software  
+5.1. Auditoria de Configuração Funcional do Software  
+5.2. Auditoria de Configuração Física do Software  
+5.3. Auditorias em processo de uma linha de base do software  
+6. Gerenciamento e entrega de versão de software  
+6.1. Construção de Software  
+6.2. Gerenciamento de Release de Software  
+7. Ferramentas de Gerenciamento de Configuração de Software  
 
 ## 7. Gerência da Engenharia de Software
+1. Iniciação e definição do escopo  
+1.1. Determinação e Negociação de Requisitos  
+1.2. Análise de Viabilidade  
+1.3. Processo para Revisão e Revisão de Requisitos  
+2. Planejamento de Projetos de Software  
+2.1. Planejamento de processo  
+2.2. Determinar entregáveis ​​ 
+2.3. Esforço, programação e estimativa de custo  
+2.4. Atribuição de recursos  
+2.5. Gerenciamento de Riscos  
+2.6. Gestão da Qualidade  
+2.7. Gerenciamento de planos  
+3. Projeto de Projeto de Projeto  
+3.1. Implementação de planos  
+3.2. Aquisição de software e gerenciamento de contratos de fornecedores  
+3.3. Implementação do Processo de Medição  
+3.4. Processo de Monitoramento  
+3.5. Processo de controle  
+3.6. Relatórios  
+4. Revisão e Avaliação  
+4.1. Determinando Satisfação de Requisitos  
+4.2. Revisando e Avaliando o Desempenho  
+5. Encerramento  
+5.1. Determinando encerramento  
+5.2. Atividades de encerramento  
+6. Medição de Engenharia de Software  
+6.1. Estabelecer e Sustentar o Compromisso de Medição  
+6.2. Planejar o processo de medição  
+6.3. Execute o processo de medição  
+6.4. Avalie a Medição  
+7. Ferramentas de gerenciamento de engenharia de software  
 
 ## 8. Processo de Engenharia de Software
+1. Definição do Processo de Software  
+1.1. Gerenciamento de Processos de Software  
+1.2. Infraestrutura de Processo de Software  
+2. Ciclos de vida do software  
+2.1. Categorias de Processos de Software  
+2.2. Modelos do ciclo de vida do software  
+2.3. Adaptação de Processo de Software  
+2.4. Considerações Práticas  
+3. Avaliação e melhoria do processo de software  
+3.1. Modelos de Avaliação de Processo de Software  
+3.2. Métodos de Avaliação de Processo de Software  
+3.3. Modelos de melhoria de processos de software  
+3.4. Avaliação contínua e programada do processo de software  
+4. Medição de software  
+4.1. Processo de software e medição do produto  
+4.2. Qualidade de Medição Resultados  
+4.3. Modelos de informações de software  
+4.4. Técnicas de Medição de Processo de Software  
+5. Ferramentas de Processo de Engenharia de Software  
 
 ## 9. Modelos e Métodos de Engenharia de Software  
 1. Modelagem  
