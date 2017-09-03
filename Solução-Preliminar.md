@@ -15,7 +15,8 @@ Abaixo serão apresentados alguns conceitos de documentação de software desej�
 6. UML (Unified Modeling Language) - Linguagem de modelagem que define representações de um sistema de forma padronizada com o objetivo de facilitar a compreensão;
 7. KAs - Áreas de conhecimento;
 8. SWEBOK (The Guide to the Software Engineering Body of Knowledge) - Descreve conhecimentos geralmente aceitos sobre engenharia de software. Suas 15 áreas de conhecimento (KAs) resumem os conceitos básicos e incluem uma lista de referência que indica informações mais detalhadas;
-9. FRAMEWOKS - Abstração que une códigos comuns entre vários projetos de software provendo uma funcionalidade genérica.
+9. FRAMEWOKS - Abstração que une códigos comuns entre vários projetos de software provendo uma funcionalidade genérica;
+10. SEO (Otimização para mecanismos de busca) - É um conjunto de técnicas de otimização para sites, blogs e páginas na web. Essas otimizações visam alcançar bons rankings orgânicos gerando tráfego e autoridade para um site ou blog.
 
 ## 2. Visão Geral
 A solução consiste em uma aplicação web que por meio de diversos artifícios, como busca, indexação de conteúdo/disciplinas, e mídias, promova e facilite a compreensão do PPC do BES através da interatividade. O mapeamento entre as disciplinas e as áreas do SWEBOK, uma vez que esclarecer a "intersecção" entre esses dois artefatos é um dos principais objetivos da aplicação, seguido de uma "interface agradável" ao usuário.
