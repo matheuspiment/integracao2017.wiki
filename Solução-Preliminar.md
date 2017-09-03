@@ -25,8 +25,8 @@ A solução consiste em uma aplicação web que por meio de diversos artifícios
 
 | \ | Estrategia|
 |--|---|
-| **Problema:** | Documento muito extenso o que dificulta a leitura e compreensão.|
-| **Solução:**  | Dividir o documento em subseções facilitando a sua leitura e compreensão. |
+| **Problema:** | Documento extenso e formal, escrito por acadêmicos para atender o público acadêmico e, em consequência, “difícil” de ser consumido pela sociedade em geral.|
+| **Solução:**  | Produzir uma “presença na web” correspondente ao Projeto Pedagógico desse curso que seja de “fácil consumo” pela sociedade em geral. |
 
 ---
 
