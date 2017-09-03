@@ -22,6 +22,13 @@ A solução consiste em uma aplicação web que por meio de diversos artifícios
 
 ## 3. Descrição do Problema e Proposta de Solução
 
+| \ | Estrategia|
+|--|---|
+| **Problema:** |Documento muito extenso o que dificulta a leitura e compreensão.|
+| **Solução:**  | Dividir o documento em subseções facilitando a sua leitura e compreensão. |
+
+---
+
 
 
 
