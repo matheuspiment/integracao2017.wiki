@@ -53,7 +53,7 @@ A solução consiste em uma aplicação web que por meio de diversos artifícios
 | \ | Estrategia|
 |--|---|
 | **Problema:** | Apresentação de fluxo e pré-requisitos. |
-| **Solução:**  | Realizar apresentação de fluxo indicado por semestre de forma a destacar os pré-requisitos, tudo isso de forma interativa. |
+| **Solução:**  | Realizar apresentação de fluxo sugerido por semestre de forma a destacar os pré-requisitos, tudo isso de forma interativa. |
 
 ---
 
@@ -64,6 +64,11 @@ A solução consiste em uma aplicação web que por meio de diversos artifícios
 
 ## 4. Ferramentas e Apoio
 
+![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/1.png)
+
+![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/2.png)
+
+![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/3.png)
 
 
 
@@ -78,7 +83,7 @@ A solução consiste em uma aplicação web que por meio de diversos artifícios
 
 
 
-<pre>
+
 ### Estratégia preliminar de solução do trabalho
 
 Como solicitado a solução consiste em uma aplicação web que por meio de diversos artifícios, como busca, indexação de conteúdo/disciplinas, e mídias, promova e facilite a compreensão do PPC do BES através da interatividade. O mapeamento entre as disciplinas e as áreas do SWEBOK está sendo realizado e é de estrema importância, uma vez que esclarecer a "intersecção" entre esses dois artefatos é um dos principais objetivos da aplicação, seguido de uma "interface agradável" ao usuário.
@@ -107,4 +112,3 @@ Como solicitado a solução consiste em uma aplicação web que por meio de dive
 #### Recursos:
 * [Unsplash](https://unsplash.com/) - para imagens
 
-</pre>
