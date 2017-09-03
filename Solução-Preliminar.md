@@ -67,7 +67,7 @@ A solução consiste em uma aplicação web que por meio de diversos artifícios
 
 ![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/1.png)
 
-![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/2.png)
+![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/2novo.png)
 
 ![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/3.png)
 
