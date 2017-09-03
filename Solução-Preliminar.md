@@ -1,3 +1,32 @@
+# **Documento de Proposta de Solução - _DPS_**
+
+## 1. Introdução
+
+Este documento visa produzir uma proposta de solução ao se definir a necessidade de um Sistema para apresentação do PPC (Projeto Pedagógico de Curso), o qual refere-se a apresentação do PPC do curso de Engenharia de Software do Instituto de Informática da Universidade Federal de Goiás. Faz parte deste documento a descrição de atributos necessários para a compreensão do Sistema, também será descrito o sistema de forma contextual, destacando o seu posicionamento frente ao problema.
+
+### 1.3. Definições, Acrônimos e Abreviações
+Abaixo serão apresentados alguns conceitos de documentação de software desejáveis para o melhor entendimento deste documento e termos aplicados ao contexto da universidade:
+
+1. UFG - Universidade Federal de Goiás;
+2. INF - Instituto de Informática;
+3. PPC - Projeto Pedagógico de Curso;
+4. BES - Bacharel em Engenharia de Software;
+5. ES - Engenharia de Software;
+6. UML (Unified Modeling Language) - Linguagem de modelagem que define representações de um sistema de forma padronizada com o objetivo de facilitar a compreensão;
+7. KAs - Áreas de conhecimento;
+8. SWEBOK (The Guide to the Software Engineering Body of Knowledge) - Descreve conhecimentos geralmente aceitos sobre engenharia de software. Suas 15 áreas de conhecimento (KAs) resumem os conceitos básicos e incluem uma lista de referência que indica informações mais detalhadas;
+9. FRAMEWOKS - Abstração que une códigos comuns entre vários projetos de software provendo uma funcionalidade genérica.
+
+## 2. Visão Geral
+A solução consiste em uma aplicação web que por meio de diversos artifícios, como busca, indexação de conteúdo/disciplinas, e mídias, promova e facilite a compreensão do PPC do BES através da interatividade. O mapeamento entre as disciplinas e as áreas do SWEBOK, uma vez que esclarecer a "intersecção" entre esses dois artefatos é um dos principais objetivos da aplicação, seguido de uma "interface agradável" ao usuário.
+
+## 3. Descrição do Problema e Proposta de Solução
+
+
+
+
+
+<pre>
 ### Estratégia preliminar de solução do trabalho
 
 Como solicitado a solução consiste em uma aplicação web que por meio de diversos artifícios, como busca, indexação de conteúdo/disciplinas, e mídias, promova e facilite a compreensão do PPC do BES através da interatividade. O mapeamento entre as disciplinas e as áreas do SWEBOK está sendo realizado e é de estrema importância, uma vez que esclarecer a "intersecção" entre esses dois artefatos é um dos principais objetivos da aplicação, seguido de uma "interface agradável" ao usuário.
@@ -25,3 +54,5 @@ Como solicitado a solução consiste em uma aplicação web que por meio de dive
 
 #### Recursos:
 * [Unsplash](https://unsplash.com/) - para imagens
+
+</pre>
