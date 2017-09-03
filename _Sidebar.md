@@ -4,6 +4,7 @@
 ---
 **Corpo de Conhecimento**
 * [Áreas e Tópicos do SWEBOK](https://github.com/matheuspiment/integracao2017/wiki/Áreas-e-Tópicos-do-SWEBOK)
+* [Áreas de Conhecimento da Engenharia de Software](https://github.com/matheuspiment/integracao2017/blob/master/docs/atividade-supervisionada-19-08-2017.md)
 
 ---
 
