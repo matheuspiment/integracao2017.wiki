@@ -24,10 +24,55 @@ A solução consiste em uma aplicação web que por meio de diversos artifícios
 
 | \ | Estrategia|
 |--|---|
-| **Problema:** |Documento muito extenso o que dificulta a leitura e compreensão.|
+| **Problema:** | Documento muito extenso o que dificulta a leitura e compreensão.|
 | **Solução:**  | Dividir o documento em subseções facilitando a sua leitura e compreensão. |
 
 ---
+
+| \ | Estrategia|
+|--|---|
+| **Problema:** | Realizar a divisão do conteúdo de forma logica.|
+| **Solução:**  | Dividir o conteúdo de acordo com as áreas de conhecimento do SWEBOK. |
+
+---
+
+| \ | Estrategia|
+|--|---|
+| **Problema:** | Dificuldade no manuseio/localização no sistema. |
+| **Solução:**  | Definir uma barra na horizontal superior fixa com as principais opções de menu de busca, que direciona o usuário a opção desejada. |
+
+---
+
+| \ | Estrategia|
+|--|---|
+| **Problema:** | Apresentação de disciplinas, ementa e bibliografias. |
+| **Solução:**  | Realizar uma apresentação intuitiva e dinâmica. |
+
+---
+
+| \ | Estrategia|
+|--|---|
+| **Problema:** | Apresentação de fluxo e pré-requisitos. |
+| **Solução:**  | Realizar apresentação de fluxo indicado por semestre de forma a destacar os pré-requisitos, tudo isso de forma interativa. |
+
+---
+
+| \ | Estrategia|
+|--|---|
+| **Problema:** | Busca rápida de conteúdo. |
+| **Solução:**  | Fixar na barra horizontal superior um campo de busca, utilizar recursos de busca inteligente com o desenvolvimento em código semântico. |
+
+## 4. Ferramentas e Apoio
+
+
+
+
+
+
+
+
+
+
 
 
 
