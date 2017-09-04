@@ -33,6 +33,7 @@ A aplicação web deverá permitir a localização de informação por meio de p
 17. A aplicação web deve se comportar de forma “esperada” pelo menos nas versões mais recentes do Google Chrome, Firefox e Safari. 
 18. A aplicação web deve ser responsiva (ou seja, contemplar usuários de tablets e smartphones).
 19. A aplicação web deve ser empacotada em um único arquivo bes.zip. Desempacotar esse arquivo é a única exigência para a implantação da aplicação web. Ou seja, esse arquivo deve conter arquivos html, css e JavaScript, além de arquivos de imagens e outros eventualmente empregados.
-20. O conteúdo da aplicação web deve conter exclusivamente elementos que não exigem o pagamento de royalties ou direitos autorais de qualquer que seja a espécie. Por exemplo, nem toda imagem disponível na internet pode ser obtida.
+20. O conteúdo da aplicação web deve conter exclusivamente elementos que não exigem o pagamento de royalties ou direitos autorais de qualquer que seja a espécie. Por exemplo, nem toda imagem disponível na internet pode ser obtida.  
 21. A aplicação web deverá estar em conformidade com as exigências nacionais de acessibilidade. 
-
+<br>
+</br>
