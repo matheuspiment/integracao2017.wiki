@@ -13,7 +13,8 @@ Produzir “presença na web” que seja de “fácil consumo” pela sociedade 
 ### Patrocinador
 O docente da disciplina, Prof. Fábio Nogueira de Lucena. 
 
-## Especificações
+# Especificações
+
 1. A “presença na web” é uma aplicação web.
 2. A aplicação web deve fazer uso de HTML5, CSS e JavaScript a serem executados no navegador (browser). Não é permitido o uso de plugins (por exemplo, Flash, Java, SilverLight, …)
 3. Essa aplicação deverá estar acessível por meio de algum link a ser acrescentado na página oficial do curso (http://www.inf.ufg.br/engenharia-de-software). 
@@ -35,5 +36,4 @@ A aplicação web deverá permitir a localização de informação por meio de p
 19. A aplicação web deve ser empacotada em um único arquivo bes.zip. Desempacotar esse arquivo é a única exigência para a implantação da aplicação web. Ou seja, esse arquivo deve conter arquivos html, css e JavaScript, além de arquivos de imagens e outros eventualmente empregados.
 20. O conteúdo da aplicação web deve conter exclusivamente elementos que não exigem o pagamento de royalties ou direitos autorais de qualquer que seja a espécie. Por exemplo, nem toda imagem disponível na internet pode ser obtida.
 21. A aplicação web deverá estar em conformidade com as exigências nacionais de acessibilidade. 
-<br>
-</br>
+
