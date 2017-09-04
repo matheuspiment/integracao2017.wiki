@@ -1,4 +1,4 @@
-![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/Screenshot%20from%202017-09-03%2017-56-59.png)
+![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/logo.png)
 * [Home](https://github.com/matheuspiment/integracao2017/wiki)
 
 ---
