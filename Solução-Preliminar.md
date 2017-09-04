@@ -65,11 +65,11 @@ A solução consiste em uma aplicação web que por meio de diversos artifícios
 
 ## 4. Ferramentas e Apoio
 
-![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/1.png)
+![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/bibliotecas.png)
 
-![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/2novo.png)
+![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/ferramentas.png)
 
-![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/3.png)
+![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/linguagens.png)
 
 
 
