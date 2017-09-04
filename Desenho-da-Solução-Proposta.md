@@ -10,7 +10,7 @@ _Documento extenso e formal, escrito por acadêmicos para atender o público aca
 **Solução:**
 
 
-![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/Untitled%20Diagram.png)
+![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/pesquisa.png)
 
 
 Visando a melhoria na apresentação do PPC BES e assim facilitar o acesso e/ou consumo para a sociedade em geral propõem-se a quebra do conteúdo em algumas seções as quais são ilustradas na figura acima e descrita abaixo.
