@@ -61,7 +61,7 @@ A solução consiste em uma aplicação web que por meio de diversos artifícios
 | \ | Estrategia|
 |--|---|
 | **Problema:** | Busca rápida de conteúdo. |
-| **Solução:**  | Fixar na barra horizontal superior um campo de busca, utilizar recursos de busca inteligente com o desenvolvimento em código semântico. |
+| **Solução:**  | Fixar na barra horizontal superior um campo de busca, utilizar recursos de busca inteligente com o desenvolvimento em código semântico, utilizando recursos como [lunrjs](https://lunrjs.com/) e documento json com a estrutura de chave (tópicos) e valor (palavras-chave para o tópico)|
 
 ## 4. Ferramentas e Apoio
 
