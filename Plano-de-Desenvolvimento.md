@@ -29,24 +29,24 @@ Para desenvolver esse projeto foi definido um processo baseado no método OOHDM,
 No processo de desenvolvimento do projeto Presença na Web será considerada as fases abaixo com a execução das atividade descritas.
 
 > **Extração de Requisitos:** _Nesta fase será feito o entendimento dos requisitos propostos para a aplicação Presença na >Web, caso necessário será realizado o detalhamento dos mesmos para melhor entendimento._
-> Para esta fase será considerada as marco:
-> **Inicio:** 15/08/2017
-> **Fim:** 25/08/2017
+> Para esta fase será considerada as marco:  
+> **Inicio:** 15/08/2017  
+> **Fim:** 25/08/2017  
 >
 > **Modelagem Conceitual** _Nesta fase será proposta as solução, definir estrategia de trabalho, definição de infra->estrutura, identificar ferramentas e bibliotecas. Caso necessário será realizado prova de conceito para validar as >propostas._
-> Para esta fase será considerada as marco: 
-> **Inicio:** 26/08/2017
-> **Fim:** 11/09/2017
+> Para esta fase será considerada as marco:   
+> **Inicio:** 26/08/2017  
+> **Fim:** 11/09/2017  
 >
 > **Projeto de Navegação e Projeto da Interface Abstrata:** _Nesta fase será feito o modelo de navegação que é uma visão >de OO orientadas a telas/interações, ou seja, as telas são tidas como objeto na modelagem._
->Para esta fase será considerada as marco:
->**Inicio:** 12/09/2017
->**Fim:** 19/09/2017
+>Para esta fase será considerada as marco:  
+>**Inicio:** 12/09/2017  
+>**Fim:** 19/09/2017  
 >
 >**Implementação:** _Nesta fase será feito a construção codificação da solução definida nas etapas anteriores._
->Para esta fase será considerada as marcos:
->**Inicio:** 20/09/2017
->**Fim:** 14/11/2017
+>Para esta fase será considerada as marcos:  
+>**Inicio:** 20/09/2017  
+>**Fim:** 14/11/2017  
 
 # Ferramentas
 
