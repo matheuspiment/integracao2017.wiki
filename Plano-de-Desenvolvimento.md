@@ -28,7 +28,7 @@ Para desenvolver esse projeto foi definido um processo baseado no método OOHDM,
 
 No processo de desenvolvimento do projeto Presença na Web será considerada as fases abaixo com a execução das atividade descritas.
 
-> **Extração de Requisitos:** _Nesta fase será feito o entendimento dos requisitos propostos para a aplicação Presença na Web, caso necessário será realizado o detalhamento dos mesmos para melhor entendimento._
+> **Extração de Requisitos:** _Nesta fase será feito o entendimento dos requisitos propostos para a aplicação Presença na Web, caso necessário será realizado o detalhamento dos mesmos para melhor entendimento._  
 > Para esta fase será considerada as marco:  
 > **Inicio:** 15/08/2017  
 > **Fim:** 25/08/2017  
