@@ -14,6 +14,9 @@ Este documento apresenta o Plano de Desenvolvimento do Projeto Presença na Web.
 **Projetista** _Propor solução, Definir solução, Definir ferramentas e infra-estrutura de trabalho e realizar prova de conceito_
 > **Responsáveis:** _Antonio Arlis Santos da Silva, Beatriz Nogueira Carvalho da Silveira, Keslley Lima da Silva e Matheus Pimenta Ribeiro Nunes_
 
+**Designer:** _Desenhar interfaces, Propor solução para facilitar o uso, propor solução que atraia o usuário_  
+> **Responsáveis:** _Antonio Arlis Santos da Silva, Beatriz Nogueira Carvalho da Silveira, Keslley Lima da Silva e Matheus Pimenta Ribeiro Nunes_  
+
 **Desenvolvedor:** _Implementa a solução definida_
 > **Responsáveis:** _Antonio Arlis Santos da Silva, Beatriz Nogueira Carvalho da Silveira, Keslley Lima da Silva e Matheus Pimenta Ribeiro Nunes_
 
@@ -25,6 +28,7 @@ Para desenvolver esse projeto foi definido um processo baseado no método OOHDM,
 * Projeto de Navegação
 * Projeto da Interface Abstrata
 * Implementação
+* _Validação_
 
 No processo de desenvolvimento do projeto Presença na Web será considerada as fases abaixo com a execução das atividade descritas.
 
@@ -36,17 +40,20 @@ No processo de desenvolvimento do projeto Presença na Web será considerada as 
 > **Modelagem Conceitual** _Nesta fase será proposta as solução, definir estrategia de trabalho, definição de infra-estrutura, identificar ferramentas e bibliotecas. Caso necessário será realizado prova de conceito para validar as propostas._  
 > Para esta fase será considerada as marco:   
 > **Inicio:** 26/08/2017  
-> **Fim:** 11/09/2017  
+> **Fim:** 07/11/2017   
 >
 > **Projeto de Navegação e Projeto da Interface Abstrata:** _Nesta fase será feito o modelo de navegação que é uma visão de OO orientadas a telas/interações, ou seja, as telas são tidas como objeto na modelagem._  
 >Para esta fase será considerada as marco:  
 >**Inicio:** 12/09/2017  
->**Fim:** 19/09/2017  
+>**Fim:** 07/11/2017 
 >
 >**Implementação:** _Nesta fase será feito a construção codificação da solução definida nas etapas anteriores._  
 >Para esta fase será considerada as marcos:  
 >**Inicio:** 20/09/2017  
 >**Fim:** 14/11/2017  
+>
+> **Validação:** _Nesta fase será feito a validação do que foi desenvolvido até o momento, as tarefas aprovadas serão consideradas como concluídas e as que não forem aprovadas retornaram para a fase de **Modelagem Conceitual** e seguirão o curso normal de desenvolvimento._  
+> **OBS.:** _Essa fase se repete ate o final do projeto ou seja um loop._  
 
 # Ferramentas
 
