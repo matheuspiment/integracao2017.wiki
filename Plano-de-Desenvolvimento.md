@@ -53,7 +53,8 @@ No processo de desenvolvimento do projeto Presença na Web será considerada as 
 >**Fim:** 14/11/2017  
 >
 > **Validação:** _Nesta fase será feito a validação do que foi desenvolvido até o momento, as tarefas aprovadas serão consideradas como concluídas e as que não forem aprovadas retornaram para a fase de **Modelagem Conceitual** e seguirão o curso normal de desenvolvimento._  
-> **OBS.:** _Essa fase se repete ate o final do projeto ou seja um loop._  
+> **OBS.:** _Essa fase se repete ate o final do projeto ou seja um loop._   
+> **Período:** _Semanalmente_  
 
 # Ferramentas
 
