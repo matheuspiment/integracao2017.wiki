@@ -15,3 +15,8 @@
 **Solução do Problema**
 * [Documento de Proposta de Solução](https://github.com/matheuspiment/integracao2017/wiki/Solução-Preliminar)
 * [Desenho da Solução Proposta](https://github.com/matheuspiment/integracao2017/wiki/Desenho-da-Solução-Proposta)
+
+---
+
+**Gerenciamento**
+* [Plano de Desenvolvimento](https://github.com/matheuspiment/integracao2017/wiki/Plano-de-Desenvolvimento)
