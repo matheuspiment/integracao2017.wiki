@@ -56,6 +56,9 @@ No processo de desenvolvimento do projeto Presença na Web será considerada as 
 > **OBS.:** _Essa fase se repete ate o final do projeto ou seja um loop._   
 > **Período:** _Semanalmente_  
 
+
+[Cronograma](https://drive.google.com/file/d/0B7EB0Q4g-MISUzN6bFRNR3BUNXM/view?usp=sharing)
+
 # Ferramentas
 
 As ferramentas foram definidas no [Documento de Proposta de Solução - DPS](https://github.com/matheuspiment/integracao2017/wiki/Solu%C3%A7%C3%A3o-Preliminar).
