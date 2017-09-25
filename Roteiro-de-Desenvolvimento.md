@@ -3,3 +3,5 @@
 # Definir afinidades
 
 ![Imagem](https://github.com/matheuspiment/integracao2017/blob/master/docs/afinidadesPPC.png)
+
+# Classificação com Swebok
