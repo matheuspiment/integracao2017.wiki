@@ -111,27 +111,53 @@
 
 |	Álgebra Linear	|
 |	--------------------------------------------------------	|
+| Fundamentos de Matemática |
+| Fundamentos de Matemática para Computação |
+| Matemática Computacional |
+| Matemática |
+| Ciências Exatas |
+| Materias de Exatas |
 
 |	Algoritmos e Estruturas de Dados 1	|
 |	--------------------------------------------------------	|
 
 |	Algoritmos e Estruturas de Dados 2	|
 |	--------------------------------------------------------	|
+| Fundamentos de Matemática |
+| Fundamentos de Matemática para Computação |
+| Matemática Computacional |
+| Matemática |
+| Ciências Exatas |
+| Materias de Exatas |
 
 |	Análise e Projeto de Algoritmos	 |
 |	--------------------------------------------------------	|
+| Fundamentos de Matemática |
+| Fundamentos de Matemática para Computação |
+| Matemática Computacional |
+| Matemática |
+| Ciências Exatas |
+| Materias de Exatas |
 
 |	Arquitetura de Computadores	|
 |	--------------------------------------------------------	|
 
 |	Arquitetura de Software	|
 |	--------------------------------------------------------	|
+| Manutenção de Software |
+| Manutenção |
 
 |	Banco de Dados	|
 |	--------------------------------------------------------	|
 
-|	Cálculo 1A	|
+|	Cálculo 1 A	|
 |	--------------------------------------------------------	|
+| Fundamentos de Matemática |
+| Fundamentos de Matemática para Computação |
+| Matemática Computacional |
+| Matemática |
+| Ciências Exatas |
+| Materias de Exatas |
 
 |	Compiladores	|
 |	--------------------------------------------------------	|
@@ -141,33 +167,119 @@
 
 |	Construção de Software	|
 |	--------------------------------------------------------	|
+| Manutenção de Software |
+| Manutenção |
+| Gerencia de Configuração de Software |
+| Gerencia de Configuração |
+| Configuração de Software |
+| Controle de Versão |
+| Gerencia de Engenharia de Software |
+| Gestão de Engenharia de Software |
+| Processo de Engenharia de Software |
+| Processo de Software |
+| Processo de Engenharia |
+| Processo |
 
 |	Design de Software	|
 |	--------------------------------------------------------	|
 
 |	Domínios de Software	|
 |	--------------------------------------------------------	|
+| Gerencia de Configuração de Software |
+| Gerencia de Configuração |
+| Configuração de Software |
+| Controle de Versão |
+| Gerencia de Engenharia de Software |
+| Gestão de Engenharia de Software |
+| Processo de Engenharia de Software |
+| Processo de Software |
+| Processo de Engenharia |
+| Processo |
 
 |	Engenharia de Sistemas	|
 |	--------------------------------------------------------	|
+| Manutenção de Software |
+| Manutenção |
+| Gerencia de Configuração de Software |
+| Gerencia de Configuração |
+| Configuração de Software |
+| Controle de Versão |
+| Gerencia de Engenharia de Software |
+| Gestão de Engenharia de Software |
+| Processo de Engenharia de Software |
+| Processo de Software |
+| Processo de Engenharia |
+| Processo |
 
 |	Engenharia de Software	|
 |	--------------------------------------------------------	|
+| Manutenção de Software |
+| Manutenção |
+| Gerencia de Configuração de Software |
+| Gerencia de Configuração |
+| Configuração de Software |
+| Controle de Versão |
+| Gerencia de Engenharia de Software |
+| Gestão de Engenharia de Software |
+| Processo de Engenharia de Software |
+| Processo de Software |
+| Processo de Engenharia |
+| Processo |
 
 |	Experiência do Usuário de Software	|
 |	--------------------------------------------------------	|
+| Manutenção de Software |
+| Manutenção |
+| Gerencia de Configuração de Software |
+| Gerencia de Configuração |
+| Configuração de Software |
+| Controle de Versão |
+| Processo de Engenharia de Software |
+| Processo de Software |
+| Processo de Engenharia |
+| Processo |
 
 |	Fundamentos de Matemática para Computação	|
 |	--------------------------------------------------------	|
+| Fundamentos de Matemática |
+| Fundamentos de Matemática para Computação |
+| Matemática Computacional |
+| Matemática |
+| Ciências Exatas |
+| Materias de Exatas |
 
 |	Gerência de Projeto de Software	|
 |	--------------------------------------------------------	|
+| Gerencia de Configuração de Software |
+| Gerencia de Configuração |
+| Configuração de Software |
+| Controle de Versão |
+| Gerencia de Engenharia de Software |
+| Gestão de Engenharia de Software |
+| Processo de Engenharia de Software |
+| Processo de Software |
+| Processo de Engenharia |
+| Processo |
 
 |	Governança e Gestão de Serviços de Software	|
 |	--------------------------------------------------------	|
+| Manutenção de Software |
+| Manutenção |
+| Gerencia de Engenharia de Software |
+| Gestão de Engenharia de Software |
+| Processo de Engenharia de Software |
+| Processo de Software |
+| Processo de Engenharia |
+| Processo |
 
 |	Interação Humano-Computador	|
 |	--------------------------------------------------------	|
+| Fundamentos de Matemática |
+| Fundamentos de Matemática para Computação |
+| Matemática Computacional |
+| Matemática |
+| Ciências Exatas |
+| Materias de Exatas |
 
 |	Introdução à Língua Brasileira de Sinais	|
 |	--------------------------------------------------------	|
@@ -177,12 +289,31 @@
 
 |	Linguagens e Paradigmas de Programação	|
 |	--------------------------------------------------------	|
+| Fundamentos de Matemática |
+| Fundamentos de Matemática para Computação |
+| Matemática Computacional |
+| Matemática |
+| Ciências Exatas |
+| Materias de Exatas |
 
 |	Linguagens Formais e Autômatos	|
 |	--------------------------------------------------------	|
+| Fundamentos de Matemática |
+| Fundamentos de Matemática para Computação |
+| Matemática Computacional |
+| Matemática |
+| Ciências Exatas |
+| Materias de Exatas |
+
 
 |	Lógica Matemática	|
 |	--------------------------------------------------------	|
+| Fundamentos de Matemática |
+| Fundamentos de Matemática para Computação |
+| Matemática Computacional |
+| Matemática |
+| Ciências Exatas |
+| Materias de Exatas |
 
 |	Mercado e Economia de Software	|
 |	--------------------------------------------------------	|
@@ -192,27 +323,70 @@
 
 |	Modelagem de Software	|
 |	--------------------------------------------------------	|
+| Manutenção de Software |
+| Manutenção |
 
 |	Padrões de Arquitetura de Software	|
 |	--------------------------------------------------------	|
+| Manutenção de Software |
+| Manutenção |
 
 |	Pesquisa Operacional	|
 |	--------------------------------------------------------	|
 
 |	Prática em Engenharia de Software	|
 |	--------------------------------------------------------	|
+| Manutenção de Software |
+| Manutenção |
+| Gerencia de Configuração de Software |
+| Gerencia de Configuração |
+| Configuração de Software |
+| Controle de Versão |
+| Gerencia de Engenharia de Software |
+| Gestão de Engenharia de Software |
 
 |	Probabilidade e Estatística A	|
 |	--------------------------------------------------------	|
+| Fundamentos de Matemática |
+| Fundamentos de Matemática para Computação |
+| Matemática Computacional |
+| Matemática |
+| Ciências Exatas |
+| Materias de Exatas |
+| Processo de Engenharia de Software |
+| Processo de Software |
+| Processo de Engenharia |
+| Processo |
 
 |	Processos de Qualidade de Software	|
 |	--------------------------------------------------------	|
+| Manutenção de Software |
+| Manutenção |
+| Gerencia de Configuração de Software |
+| Gerencia de Configuração |
+| Configuração de Software |
+| Controle de Versão |
+| Gerencia de Engenharia de Software |
+| Gestão de Engenharia de Software |
 
 |	Processos de Software	|
 |	--------------------------------------------------------	|
+| Gerencia de Configuração de Software |
+| Gerencia de Configuração |
+| Configuração de Software |
+| Controle de Versão |
+| Gerencia de Engenharia de Software |
+| Gestão de Engenharia de Software |
+| Processo de Engenharia de Software |
+| Processo de Software |
+| Processo de Engenharia |
+| Processo |
 
 |	Programação Orientada a Objetos	|
 |	--------------------------------------------------------	|
+| Manutenção de Software |
+| Manutenção |
+
 
 |	Projeto de Software	|
 |	--------------------------------------------------------	|
@@ -222,6 +396,8 @@
 
 |	Requisitos de Software	|
 |	--------------------------------------------------------	|
+| Gerencia de Engenharia de Software |
+| Gestão de Engenharia de Software |
 
 |	Sistemas Distribuídos	|
 |	--------------------------------------------------------	|
