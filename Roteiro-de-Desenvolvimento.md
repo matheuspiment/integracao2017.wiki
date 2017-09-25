@@ -32,17 +32,36 @@
 >08. Experiência do Usuário de Software
 >09. Pratica em Engenharia de Software 
 
-*
-Gerencia de Engenharia de Software - Engenharia de Software - Construção de Software - Processos de Software - Engenharia de Sistemas - Domínios de Software - Gerência de Projeto de Software - Requisitos de Software - Governança e Gestão de Serviços de Software - Processo de Qualidade de Software - Prática em Engenharia de Software
+* Gerencia de Engenharia de Software
+>01. Engenharia de Software 
+>02. Construção de Software 
+>03. Processos de Software 
+>04. Engenharia de Sistemas 
+>05. Domínios de Software 
+>06. Gerência de Projeto de Software 
+>07. Requisitos de Software 
+>08. Governança e Gestão de Serviços de Software 
+>09. Processo de Qualidade de Software 
+>10. Prática em Engenharia de Software
 
+* Fundamentos Matemáticos 
+>01. Análise e Projeto de Algoritmos 
+>02. Cálculo 1A 
+>03. Fundamentos de Matemática para Computação 
+>04. Probabilidade e Estatística A 
+>05. Álgebra Linear 
+>06. Lógica Matemática 
+>07. Linguagens e Paradigmas de Programação
+>08. Linguagens Formais e Autômatos  
+>09. Estrutura de Dados 2
 
-
-
-Fundamentos Matemáticos - Análise e Projeto de Algoritmos - Cálculo 1A - Fundamentos de Matemática para Computação - Probabilidade e Estatística A - Álgebra Linear - Lógica Matemática - Linguagens e Paradigmas de Programação
- - Linguagens Formais e Autômatos - Estrutura de Dados 2
-
-
-
-
-Processo de Engenharia de Software - Engenharia de Software - Construção de Software - Processos de Software - Engenharia de Sistemas - Domínios de Software - Gerência de Projeto de Software - Experiência do Usuário de Software - Governança e Gestão de Serviços de Software
- - Prática em Engenharia de Software
+* Processo de Engenharia de Software 
+>01. Engenharia de Software 
+>02. Construção de Software 
+>03. Processos de Software 
+>04. Engenharia de Sistemas 
+>05. Domínios de Software 
+>06. Gerência de Projeto de Software 
+>07. Experiência do Usuário de Software 
+>08. Governança e Gestão de Serviços de Software
+>09. Prática em Engenharia de Software
