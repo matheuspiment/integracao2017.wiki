@@ -21,7 +21,7 @@
 >12. Experiência do Usuário de Software
 >13. Pratica em Engenharia de Software
 
-*Gerencia de Configuração de Software
+* Gerencia de Configuração de Software
 >01. Construção de Software
 >02. Gerência de Projeto de Software
 >03. Engenharia de Software
@@ -33,3 +33,16 @@
 >09. Pratica em Engenharia de Software 
 
 *
+Gerencia de Engenharia de Software - Engenharia de Software - Construção de Software - Processos de Software - Engenharia de Sistemas - Domínios de Software - Gerência de Projeto de Software - Requisitos de Software - Governança e Gestão de Serviços de Software - Processo de Qualidade de Software - Prática em Engenharia de Software
+
+
+
+
+Fundamentos Matemáticos - Análise e Projeto de Algoritmos - Cálculo 1A - Fundamentos de Matemática para Computação - Probabilidade e Estatística A - Álgebra Linear - Lógica Matemática - Linguagens e Paradigmas de Programação
+ - Linguagens Formais e Autômatos - Estrutura de Dados 2
+
+
+
+
+Processo de Engenharia de Software - Engenharia de Software - Construção de Software - Processos de Software - Engenharia de Sistemas - Domínios de Software - Gerência de Projeto de Software - Experiência do Usuário de Software - Governança e Gestão de Serviços de Software
+ - Prática em Engenharia de Software
