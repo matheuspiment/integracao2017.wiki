@@ -41,6 +41,21 @@
 >02. Engenharia de Requisitos 
 >03. Arquitetura de Software
 >04. Construção de Software
+>05. Projeto de Software ****
+>06. Modelagem de Software
+>07. Design de Software
+>08. Software Concorrente e Distribuído
+>09. Software para Sistemas Ubíquos
+>10. Pratica em Engenharia de Software
+Introdução à Programação
+Programação Orientada a Objetos
+Engenharia de Sistemas
+
+* Teste de Software
+>01. Engenharia de Software - ok
+>02. Engenharia de Requisitos 
+>03. Arquitetura de Software
+>04. Construção de Software  - ok
 >05. Projeto de Software
 >06. Modelagem de Software
 >07. Design de Software
@@ -48,10 +63,13 @@
 >09. Software para Sistemas Ubíquos
 >10. Pratica em Engenharia de Software
 
-* Teste de Software
-
-
 * Fundamentos de Computação
+Introdução à Programação
+Algoritmos e Estruturas de Dados 1
+Programação Orientada a Objetos
+Algoritmos e Estruturas de Dados 2
+Linguagens e Paradigmas de Programação
+Linguagens Formais e Autômatos ****
 
 
 * Manutenção de Software  
