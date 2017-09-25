@@ -6,6 +6,48 @@
 
 # Classificação com Swebok
 
+* Engenharia de Requisitos  
+>01. Engenharia de Software
+>02. Engenharia de Requisitos
+>03. Interação Humano-Computador
+>04. Governança e Gestão de Serviços de Software
+>05. Projeto de Software
+>06. Modelagem de Software
+>07. Processo de Qualidade de Software
+>08. Arquitetura de Software
+>09. Teste de Software
+>10. Design de Software
+>11. Engenharia de Sistema
+>12. Experiência do Usuário de Software
+>13. Pratica em Engenharia de Software
+
+* Design
+>01. Engenharia de Software
+>02. Engenharia de Requisitos *************
+>03. Interação Humano-Computador
+>04. Construção de Software
+>05. Projeto de Software
+>06. Modelagem de Software
+>07. Processo de Qualidade de Software
+>08. Arquitetura de Software
+>09. Teste de Software
+>10. Design de Software
+>11. Engenharia de Sistema
+>12. Experiência do Usuário de Software
+>13. Pratica em Engenharia de Software
+
+>01. 
+>02. Gerência de Projeto de Software
+>03. Engenharia de Software
+>04. Processo de Software
+>05. Engenharia de Sistema
+>06. Domínios de Software
+>07. Processos de Qualidade de Software
+>08. Experiência do Usuário de Software
+>09. Pratica em Engenharia de Software 
+
+****
+
 * Manutenção de Software  
 >01. Programação Orientada a Objetos
 >02. Engenharia de Software
@@ -16,10 +58,9 @@
 >07. Processo de Qualidade de Software
 >08. Arquitetura de Software
 >09. Padrões de Arquitetura de Software
->10. Modelagem de Software
->11. Engenharia de Sistema
->12. Experiência do Usuário de Software
->13. Pratica em Engenharia de Software
+>10. Engenharia de Sistema
+>11. Experiência do Usuário de Software
+>12. Pratica em Engenharia de Software
 
 * Gerencia de Configuração de Software
 >01. Construção de Software
