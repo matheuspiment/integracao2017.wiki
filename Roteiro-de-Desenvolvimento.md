@@ -64,12 +64,12 @@ Engenharia de Sistemas
 >10. Pratica em Engenharia de Software
 
 * Fundamentos de Computação
-Introdução à Programação
-Algoritmos e Estruturas de Dados 1
-Programação Orientada a Objetos
-Algoritmos e Estruturas de Dados 2
-Linguagens e Paradigmas de Programação
-Linguagens Formais e Autômatos ****
+>01. Introdução à Programação
+>02. Algoritmos e Estruturas de Dados 1
+>03. Programação Orientada a Objetos
+>04. Algoritmos e Estruturas de Dados 2
+>05. Linguagens e Paradigmas de Programação
+>06. Linguagens Formais e Autômatos ****
 
 
 * Manutenção de Software  
