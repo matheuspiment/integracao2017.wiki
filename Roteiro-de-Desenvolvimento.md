@@ -448,3 +448,7 @@ Engenharia de Sistemas
 * Clicando em algumas disciplina sera apresentado as demais informações conforme tela:
 
 ![Imagem]()
+
+* A tela informação será apresentada conforme a tela abaixo, onde terá um menu lateral com os tópicos referentes a informações gerais do curso disponível no PPC.
+
+![Imagem](https://github.com/matheuspiment/integracao2017/blob/master/docs/Informa%C3%A7%C3%A3o.png) 
