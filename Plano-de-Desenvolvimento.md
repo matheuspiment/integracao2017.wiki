@@ -5,11 +5,11 @@ Este documento apresenta o Plano de Desenvolvimento do Projeto Presença na Web.
 # Papeis
 
 **Gerente de Projeto** _Administrar e acompanhar a execução do projeto, Controlar o ambiente de desenvolvimento, controlar recursos e Gerenciar restrições._ 
-> **Responsável:** _Matheus Pimenta Ribeiro Nunes_
+> **Responsável:** _Antonio Arlis Santos da Silva_
 
 **Analista de requisito** _Analisar as especificações, propor detalhamento das especificações e esclarecer dúvidas_
 > **Responsável:** _Beatriz Nogueira Carvalho da Silveira_  
-> **Apoio:** _Antonio Arlis Santos da Silva e Keslley Lima da Silva_
+> **Apoio:** _Matheus Pimenta Ribeiro Nunes e Keslley Lima da Silva_
 
 **Projetista** _Propor solução, Definir solução, Definir ferramentas e infra-estrutura de trabalho e realizar prova de conceito_
 > **Responsáveis:** _Antonio Arlis Santos da Silva, Beatriz Nogueira Carvalho da Silveira, Keslley Lima da Silva e Matheus Pimenta Ribeiro Nunes_
@@ -18,7 +18,8 @@ Este documento apresenta o Plano de Desenvolvimento do Projeto Presença na Web.
 > **Responsáveis:** _Antonio Arlis Santos da Silva, Beatriz Nogueira Carvalho da Silveira, Keslley Lima da Silva e Matheus Pimenta Ribeiro Nunes_  
 
 **Desenvolvedor:** _Implementa a solução definida_
-> **Responsáveis:** _Antonio Arlis Santos da Silva, Beatriz Nogueira Carvalho da Silveira, Keslley Lima da Silva e Matheus Pimenta Ribeiro Nunes_
+> **Responsáveis:** _Matheus Pimenta Ribeiro Nunes_
+> **Apoio:** _Antonio Arlis Santos da Silva, Beatriz Nogueira Carvalho da Silveira e Keslley Lima da Silva_  
 
 # Metodologia
 
