@@ -442,7 +442,12 @@ Engenharia de Sistemas
 
 # Definir Paginas e Conteúdos
 
-* A pagina de matriz curricular segue a divisão de fluxo sugerido, as disciplinas serão apresentadas em caixa conforme tela abaixo:
+* Pagina Home segue conforme abaixo:
+
+![Imagem](https://github.com/matheuspiment/integracao2017/blob/master/docs/HomePagina.png)
+
+* A pagina de matriz curricular segue a divisão de fluxo sugerido, as disciplinas serão apresentadas em caixa conforme tela abaixo:  
+  
 ![Imagem](https://github.com/matheuspiment/integracao2017/blob/master/docs/Pagina%20Matriz%20Curricular.png)
 
 * Clicando em algumas disciplina sera apresentado as demais informações conforme tela:
