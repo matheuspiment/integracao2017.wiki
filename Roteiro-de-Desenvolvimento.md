@@ -463,6 +463,18 @@ Engenharia de Sistemas
 
 ### Pagina home
 
+**Titulo Centralizado:** Projeto Pedagógico do Curso Bacharelado em Engenharia de Software
+
+**Mensagem de apresentação:**  
+O curso de Bacharelado em Engenharia de Software (BES) é oferecido pelo Instituto de Informática (INF) da Universidade Federal de Goiás (UFG). A primeira versão do Projeto Pedagógico do Curso (PPC) foi criada em 2008, a segunda versão, apresentada neste website e registrada no atual Projeto Pedagógico do Curso (PPC), é fruto de uma reflexão de dois anos do Núcleo Docente Estruturante (NDE), que reinventou o BES.
+
+
+**Tópico 1:**
+
+**Tópico 2:**
+
+**Tópico 3:**
+
 ### Matriz Curricular
 
 ### Informações
