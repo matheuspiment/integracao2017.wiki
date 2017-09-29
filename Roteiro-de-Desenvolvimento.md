@@ -517,19 +517,19 @@ Ementa:
 9.	Empresas de tecnologia da informação.   
 10.	Incubadoras de empresas.  
 
-Bibliografia básica:
-•	FONSECA FILHO, C. História da computação: O Caminho do Pensamento e da Tecnologia. Porto Alegre: EDIPUCRS, 2007.
-•	MASIERO, P. Ética em Computação. Editora da USP, 2000.
-•	VELOSO, R. Tecnologias da Informação e Comunicação: Desafios e Perspectivas. São Paulo: Saraiva, 2011.
+Bibliografia básica:    
+•	FONSECA FILHO, C. História da computação: O Caminho do Pensamento e da Tecnologia. Porto Alegre: EDIPUCRS, 2007.   
+•	MASIERO, P. Ética em Computação. Editora da USP, 2000.   
+•	VELOSO, R. Tecnologias da Informação e Comunicação: Desafios e Perspectivas. São Paulo: Saraiva, 2011.   
 
-Bibliografia complementar:
-•	CHALITA, G. Os Dez Mandamentos da Ética. Editora Nova Fronteira, 2003.
-•	DRUMMOND, V. Internet, Privacidade e Dados Pessoais. Editora Lumen Juris, 2003.
-•	KACZMARCZYK, L. C. Computers and Society: Computing for Good. Chapman & Hall/CRC Textbooks in Computing. CRC Press, 2011.
-•	LUCCA, N.; FILHO, A. S. Direito & Internet. Editora Edipro, 2001.
-•	PAESANI, L. M. Direito de Informática. Editora Atlas, 2005.
+Bibliografia complementar:   
+•	CHALITA, G. Os Dez Mandamentos da Ética. Editora Nova Fronteira, 2003.   
+•	DRUMMOND, V. Internet, Privacidade e Dados Pessoais. Editora Lumen Juris, 2003.   
+•	KACZMARCZYK, L. C. Computers and Society: Computing for Good. Chapman & Hall/CRC Textbooks in Computing. CRC Press, 2011.   
+•	LUCCA, N.; FILHO, A. S. Direito & Internet. Editora Edipro, 2001.   
+•	PAESANI, L. M. Direito de Informática. Editora Atlas, 2005.    
 
-Informações:
+Informações:   
 A disciplina “Computador e Sociedade” incluem, em seus ementários, tópicos pertinentes às exigências da Resolução Nº 1 de 17 de junho de 2004. Em particular, remetem para o conhecimento de questões pertinentes ao continente africano e para o conhecimento e respeito à diversidade.
 
 >Saiba mais  (Lincar com a Resolução Nº 1 de 17 de junho de 2004)
@@ -545,15 +545,23 @@ Total: 128 horas
 
 Unidade responsável: Instituto de Informática (INF)   
 
-Natureza: Núcleo comum / obrigatória  
+Natureza: Núcleo Comum (NC) / obrigatória  
 
 Pré-requisito: Nenhum   
 
 Ementa:
+1.	Introdução a algoritmos. 
+2.	Conceitos básicos de programas: constantes; tipos de dados primitivos; variáveis; atribuição; entrada e saída de dados; expressões; estruturas de decisão; estruturas de repetição. 
+3.	Ponteiro. 
+4.	Estruturas de dados homogêneas e heterogêneas: vetores, matrizes, cadeias de caracteres, registros. Subprogramas: funções; passagens de parâmetros por valor e por referência, recursividade. 
+5.	Manipulação de arquivos: abertura, fechamento, leitura e gravação. 
+6.	Tipos de acesso a arquivos: sequencial e indexado. 
+7.	Tipos de arquivos (texto e binário). 
+8.	Transcrição de algoritmos para uma linguagem de programação.  
+9.	Domínio de uma linguagem de programação: sintaxe e semântica; interpretação e compilação de programas; ambiente de desenvolvimento de programas; estilo de codificação; documentação de código; técnicas de depuração e técnicas de profiling; desenvolvimento e uso de bibliotecas.
 
-Condições minimas:
 
-Bibliografia básica:
+Bibliografia básica:  
 
 Bibliografia complementar:
 
