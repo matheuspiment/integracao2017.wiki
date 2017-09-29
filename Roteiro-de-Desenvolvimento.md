@@ -468,12 +468,27 @@ Engenharia de Sistemas
 **Mensagem de apresentação:**  
 O curso de Bacharelado em Engenharia de Software (BES) é oferecido pelo Instituto de Informática (INF) da Universidade Federal de Goiás (UFG). A primeira versão do Projeto Pedagógico do Curso (PPC) foi criada em 2008, a segunda versão, apresentada neste website e registrada no atual Projeto Pedagógico do Curso (PPC), é fruto de uma reflexão de dois anos do Núcleo Docente Estruturante (NDE), que reinventou o BES.
 
+>Saiba mais   e    Downloads
 
-**Tópico 1:**
 
-**Tópico 2:**
+**Tópico 1:** Instituto de Informática
 
-**Tópico 3:**
+O Instituto de Informática da UFG possui sólida experiência no ensino superior em Computação, iniciada em 1983, com a primeira turma do curso de Bacharelado em Ciências da Computação (CC). A partir de 2009 foram criados mais dois cursos de graduação: o Bacharelado em Engenharia de Software (BES) e o Bacharelado em Sistemas de Informação (SI). O INF também é responsável por dezenas de disciplinas da área de Computação ministradas para diversos cursos de graduação de várias unidades de ensino da UFG.
+
+>Saiba mais
+
+**Tópico 2:** Perfil do egresso
+
+O egresso do BES é um profissional com capacitação sólida em engenharia de software. Essa capacitação advém de formação básica consistente em computação e de abrangente e aprofundada em engenharia de software. 
+O mercado de atuação do egresso é abrangente, e decorre da dependência da sociedade por software. Adicionalmente, tal dependência tem se expandido com novos produtos, serviços e processos. 
+
+>Saiba mais
+
+**Tópico 3:** Definição das disciplinas
+
+As disciplinas do BES foram definidas com substancial cruzamento de fronteiras de subáreas do conhecimento da Engenharia de Software. A estratégia na qual se define uma disciplina por subárea foi preterida. Convém ressaltar que o corpo de conhecimento da área [SWEBOK 2014] foi extensivamente empregado, mas não como exemplo de organização didática. 
+
+>Saiba mais
 
 ### Matriz Curricular
 
