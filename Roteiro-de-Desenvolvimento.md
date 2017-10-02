@@ -575,3 +575,97 @@ Informações:
 
 
 ### Informações
+
+* Listra de siglas   
+
+|	Sigla	|	Descrição	|   
+|---------------|-----------------------|  
+|	ACM 	|	 Association for Computing Machinery	|  
+|	BES 	|	 Bacharelado em Engenharia de Software	|  
+|	CAPES 	|	 Coordenação de Aperfeiçoamento de Pessoal de Nível Superior	|  
+|	CC 	|	 Ciências da Computação (bacharelado)	|  
+|	COMTEC 	|	 Comunidade Tecnológica de Goiás	|  
+|	CNPq 	|	 Conselho Nacional de Desenvolvimento Científico e Tecnológico	|  
+|	DCN 	|	 Diretrizes Curriculares Nacionais	|  
+|	ENADE 	|	 Exame Nacional de Desempenho de Estudantes	|  
+|	FAPEG 	|	 Fundação de Apoio à Pesquisa do Estado de Goiás	|  
+|	IEEE 	|	 Institute of Electrial and Electronics Engineers	|  
+|	IME 	|	 Instituto de Matemática e Estatística	|  
+|	INF 	|	 Instituto de Informática	|  
+|	Letras 	|	 Faculdade de Letras	|  
+|	MEC 	|	 Ministério da Educação	|  
+|	NDE 	|	 Núcleo Docente Estruturante	|  
+|	P&D 	|	 Pesquisa e Desenvolvimento	|  
+|	PPC 	|	 Projeto Pedagógico de Curso	|  
+|	REUNI 	|	 Reestruturação e Expansão das Universidades Federais	|  
+|	SI 	|	 Sistemas de Informação (bacharelado)	|  
+|	TAE 	|	 Técnico Administrativo em Educação	|  
+|	TIC 	|	 Tecnologia da Informação e Comunicação	|  
+|	UFG 	|	 Universidade Federal de Goiás	|  
+
+
+* Apresentação
+O curso de Bacharelado em Engenharia de Software (BES) é oferecido pelo Instituto de Informática (INF) da Universidade Federal de Goiás (UFG). A primeira versão do Projeto Pedagógico do Curso (PPC) foi criada em 2008, a segunda versão, registrada nesse documento, é fruto de uma reflexão de dois anos do Núcleo Docente Estruturante (NDE), que reinventou o BES.
+
+A busca pela qualidade é a motivação (p. 13 - Lincar) dessa segunda versão, que só pode ser adequadamente compreendida com o detalhamento da história da criação do curso e do cenário no qual está inserido (p. 10 - Lincar), o que lembra Paulo Freire, segundo o qual “toda leitura de texto pressupõe uma rigorosa leitura do contexto”.
+
+Não houve alteração relevante dos objetivos do curso (p. 14 - Lincar), nem tampouco do perfil do egresso (p. 15 - Lincar), contudo, ambos foram refinados. Os requisitos legais e normativos foram ampliados pelas diretrizes curriculares nacionais (que não existiam quando a primeira versão foi produzida). Em particular, a estratégia para atender a educação das relações étnico-raciais e para o ensino de história e cultura afro-brasileira e africana foi revista em sua totalidade.
+
+A estrutura curricular (p. 35 - Lincar) sofreu mudanças significativas. Em particular, o fluxo sugerido, nos quatro primeiros períodos, inclui apenas disciplinas de formação básica em computação. A disciplina “Prática em Engenharia de Software” (p. 75 - Lincar) é o elemento integrador do curso, com carga horária de 320 horas. Em particular, as disciplinas específicas de Engenharia de Software são acompanhadas de uma seção adicional, “condições mínimas” (p. 56 - Lincar), que estabelece competências a serem demonstradas/adquiridas pelo estudante em cada uma delas.
+
+A busca por um curso de Engenharia de Software melhor é uma atribuição contínua do NDE estabelecida nesse PPC por meio de princípios (p. 23 - Lincar). Esse compromisso é oportuno para estabelecer claramente a responsabilidade pela gestão do presente PPC pelo NDE, sem o qual esse texto resume-se a um registro de intenções.
+
+* Dados do Curso
+Nome do curso Engenharia de Software
+
+Grau acadêmico Bacharelado
+
+Título do egresso Bacharel(a) em Engenharia de Software
+
+Área de conhecimento
+
+(CNPq) Ciências Exatas e da Terra (1.00.00.00-3) Ciência da Computação (1.03.00.00-7) Metodologia e Técnicas da Computação (1.03.03.00-6) Engenharia de Software (1.03.03.02-2)
+
+Modalidade Presencial
+
+Local de oferta Instituto de Informática (UFG) Alameda Palmeiras, Quadra D, Câmpus Samambaia Goiânia (GO), CEP 74690-900
+
+Reconhecimento Portaria Nº 819 de 29 de outubro de 2015. Número de registro no e-MEC: 201307356.
+
+Responsável Instituto de Informática (INF)
+
+Unidades executoras Instituto de Informática (INF) Instituto de Matemática e Estatística (IME) Faculdade de Letras (Letras)
+
+Número de vagas 40 vagas anuais
+
+Carga horária 3200
+
+Duração do curso em
+
+semestres 9 semestres
+
+Turno de
+
+funcionamento Noturno
+
+Forma de ingresso Sistema de Seleção Unificada (SiSU). Em caso de existência de vagas é possível o ingresso através: (a) de transferência de outras instituições de ensino superior; (b) portadores de diploma ou (c) reingresso. Essas opções dependem de processo seletivo específico na UFG.
+
+* Instituto de Informática 
+O Instituto de Informática da UFG possui sólida experiência no ensino superior em Computação, iniciada em 1983, com a primeira turma do curso de Bacharelado em Ciências da Computação (CC). A partir de 2009 foram criados mais dois cursos de graduação: o Bacharelado em Engenharia de Software (BES) e o Bacharelado em Sistemas de Informação (SI). O INF também é responsável por dezenas de disciplinas da área de Computação ministradas para diversos cursos de graduação de várias unidades de ensino da UFG.
+
+Na pós-graduação lato sensu o INF já ofertou dezenas de edições dos mais variados cursos de especialização na área de Computação. Na pós-graduação stricto sensu o INF oferece, desde 2001, o Mestrado em Ciência da Computação. A partir de 2010 o INF passou a oferecer o Doutorado em Ciência da Computação.
+
+Essa história perfaz mais de três décadas de ensino, com milhares de egressos, alguns deles ocupando cargos de destaque em universidades, empresas e organizações tanto no Brasil quanto no exterior.
+
+O INF construiu, ao longo desse período, um consistente envolvimento com empresas e organizações de Tecnologia da Informação e Comunicação (TIC). O Apoema [APOEMA] é o órgão do INF responsável pela cooperação e interação com organizações externas, com foco em soluções inovadoras.
+
+Um número significativo de projetos de Pesquisa e Desenvolvimento (P&D) já foi realizado pelo INF em parceria com organizações locais, e alguns com empresas multinacionais (como Dell e HP, por exemplo). O INF também já participou de vários projetos de inovação tecnológica financiados pela Fundação de Apoio à Pesquisa do Estado de Goiás (FAPEG).
+* Sobre o Curso  
+
+* Atividades Complementares
+* Ensino, Pesquisa e Extensão
+* Estágio
+* NDE
+* Requisitos legais e normativos
+* Estrutura Curricular
+* Equivalência com PPC 2008
