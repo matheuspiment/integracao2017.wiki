@@ -47,9 +47,9 @@
 >08. Software Concorrente e Distribuído
 >09. Software para Sistemas Ubíquos
 >10. Pratica em Engenharia de Software
-Introdução à Programação
-Programação Orientada a Objetos
-Engenharia de Sistemas
+>11. Introdução à Programação
+>12. Programação Orientada a Objetos
+>13. Engenharia de Sistemas
 
 * Teste de Software
 >01. Engenharia de Software 
@@ -107,7 +107,7 @@ Engenharia de Sistemas
 >09. Processo de Qualidade de Software 
 >10. Prática em Engenharia de Software
 
-* Fundamentos Matemáticos 
+* Fundamentos Matemáticos  
 >01. Análise e Projeto de Algoritmos 
 >02. Cálculo 1A 
 >03. Fundamentos de Matemática para Computação 
@@ -118,7 +118,7 @@ Engenharia de Sistemas
 >08. Linguagens Formais e Autômatos  
 >09. Estrutura de Dados 2
 
-* Processo de Engenharia de Software 
+* Processo de Engenharia de Software  
 >01. Engenharia de Software 
 >02. Construção de Software 
 >03. Processos de Software 
@@ -128,7 +128,20 @@ Engenharia de Sistemas
 >07. Experiência do Usuário de Software 
 >08. Governança e Gestão de Serviços de Software
 >09. Prática em Engenharia de Software
-
+  
+* Modelos e Métodos de Engenharia de Software  
+-------
+  
+  
+* Prática Profissional de Engenharia de Software  
+  
+  
+* Economia de Engenharia de Software  
+  
+  
+* Fundamentos da Engenharia  
+  
+  
 # Dicionario de Busca
 
 |	Álgebra Linear	|
