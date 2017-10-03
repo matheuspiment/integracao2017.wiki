@@ -1,4 +1,4 @@
-# Bem vindo à Wiki do Projeto integracao2017!
+# Bem-vindo à Wiki do Projeto integracao2017!
 
 Um curso de graduação no Brasil é definido por meio do seu Projeto Pedagógico. Trata-se de um documento extenso e formal, escrito por acadêmicos para atender o público acadêmico e, em consequência, “difícil” de ser consumido pela sociedade em geral. O presente projeto visa, para o Bacharelado em Engenharia de Software (BES) do Instituto de Informática da UFG, produzir uma “presença na web” correspondente ao Projeto Pedagógico (PDF) desse curso que seja de “fácil consumo” pela sociedade em geral.
 
