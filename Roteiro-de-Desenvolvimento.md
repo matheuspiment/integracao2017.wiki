@@ -479,27 +479,32 @@
 **Titulo Centralizado:** Projeto Pedagógico do Curso Bacharelado em Engenharia de Software
 
 **Mensagem de apresentação:**  
-O curso de Bacharelado em Engenharia de Software (BES) é oferecido pelo Instituto de Informática (INF) da Universidade Federal de Goiás (UFG). A primeira versão do Projeto Pedagógico do Curso (PPC) foi criada em 2008, a segunda versão, apresentada neste website e registrada no atual Projeto Pedagógico do Curso (PPC), é fruto de uma reflexão de dois anos do Núcleo Docente Estruturante (NDE), que reinventou o BES.
+O curso de Bacharelado em Engenharia de Software (BES) é oferecido pelo Instituto de Informática (INF) da Universidade Federal de Goiás (UFG).
+
+A bacharela ou o bacharel em Engenharia de Software é capaz de efetivamente contrubuir com equipes na produção de modelos abstratos de software e realizá-loa por meio de código de qualidade. Essa contribuição é pautada por postura profissional e conduta ética.
+
+Ficou intereçado? Para mais informações, conheça o Projeto Pedagógico do Curso (PPC):
 
 >Saiba mais   e    Downloads
 
 
-**Tópico 1:** Instituto de Informática
-
-O Instituto de Informática da UFG possui sólida experiência no ensino superior em Computação, iniciada em 1983, com a primeira turma do curso de Bacharelado em Ciências da Computação (CC). A partir de 2009 foram criados mais dois cursos de graduação: o Bacharelado em Engenharia de Software (BES) e o Bacharelado em Sistemas de Informação (SI). O INF também é responsável por dezenas de disciplinas da área de Computação ministradas para diversos cursos de graduação de várias unidades de ensino da UFG.
-
->Saiba mais
-
-**Tópico 2:** Perfil do egresso
-
-O egresso do Bacharelado em Engenharia de Software (BES) é um profissional com capacitação sólida em engenharia de software. Essa capacitação advém de formação básica consistente em computação e de abrangente e aprofundada em engenharia de software. 
-O mercado de atuação do egresso é abrangente, e decorre da dependência da sociedade por software. Adicionalmente, tal dependência tem se expandido com novos produtos, serviços e processos. 
+**Tópico 1:** Sobre o Curso  
+O Curso de Engenharia de Software forma o profissional de software, o engenheiro de Software, apto a participar de e conduzir empreendimentos de softwares que sejam competitivos no mercado global. O estudante recebe formação que lhe assegura sólida carreira na valiosa indústria de software e o inicia no processo de formação de sua própria reputação como profissional.
 
 >Saiba mais
 
-**Tópico 3:** Matriz curricular
+**Tópico 2:** Estrutura curricular  
+A matriz curricular do curso perfaz 44 disciplinas. Sendo 17 disciplinas de formação básica em computação. Em particular, 4 disciplinas são oferecidas pelo Instituto de Matemática e Estatística (IME) e as outras 13 oferecidas pelo INF que  fornecem uma sólida formação em Computação, o que inclui o recomendado para a formação em Matemática. E as demais disciplinas com ênfase na formação específica em Engenharia de Software.
 
-A matriz curricular do curso perfaz 44 disciplinas, 17 disciplinas de formação básica em computação. Em particular, são 4 disciplinas oferecidas pelo Instituto de Matemática e Estatística (IME) e as outras 13 oferecidas pelo INF. Todas elas são obrigatórias e pertencem ao Núcleo Comum (NC). 
+>Saiba mais
+
+**Tópico 1:** Disciplinas  
+As disciplinas estão organizadas em nove períodos letivos. Os quatro primeiros períodos concentram as disciplinas de formação básica em Computação: disciplinas de Computação propriamente ditas e aquelas de Matemática. Os demais períodos incluem disciplinas com ênfase na formação específica em Engenharia de Software.
+
+>Saiba mais
+
+**Tópico 1:** Outras informações  
+O Bacharelado em Engenharia de Software (BES) existe e se mantém em um contexto no qual se destaca a aptidão do Instituto de Informática, a carência de mão de obra apta a desenvolver softwares de qualidade e a importância local do curso.
 
 >Saiba mais
 
