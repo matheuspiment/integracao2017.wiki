@@ -130,7 +130,32 @@
 >09. Prática em Engenharia de Software
   
 * Modelos e Métodos de Engenharia de Software  
--------
+>01. Gerência de Projeto de Software
+>02. Engenharia de Software 
+>03. Processo de Software 
+>04. Projeto de Software 
+>05. Modelagem de Software
+>06. Engenharia de Sistema
+>07.Design de Software 
+>08. Arquitetura de Software
+>09. Requisitos de Software
+>10. Teste de Software
+>11. Pratica em Engenharia de Software
+  
+* Qualidade de Software  
+>01. Construção de Software
+>02. Gerência de Projeto de Software 
+>03. Engenharia de Software   
+>05. Interação Humano-Computador 
+>06. Modelagem de Software 
+>07. Processo de Software
+>08. Engenharia de Sistema 
+>09. Requisitos de Software 
+>10.Teste de Software 
+>11. Governança e Gestão de Serviços de Software 
+>12. Processos de Qualidade de Software  
+>13. Experiência do Usuário de Software 
+>14. Pratica em Engenharia de Software 
   
   
 * Prática Profissional de Engenharia de Software  
