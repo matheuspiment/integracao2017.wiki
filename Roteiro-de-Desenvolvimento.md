@@ -69,6 +69,7 @@
 >04. Algoritmos e Estruturas de Dados 2
 >05. Linguagens e Paradigmas de Programação
 >06. Linguagens Formais e Autômatos  
+>07. Arquitetura de Computadores  
   
 * Manutenção de Software  
 >01. Programação Orientada a Objetos
@@ -135,7 +136,7 @@
 >03. Processo de Software 
 >04. Projeto de Software 
 >05. Modelagem de Software
->06. Engenharia de Sistema
+>06. Engenharia de Sistema  
 >07.Design de Software 
 >08. Arquitetura de Software
 >09. Requisitos de Software
@@ -151,7 +152,7 @@
 >07. Processo de Software
 >08. Engenharia de Sistema 
 >09. Requisitos de Software 
->10.Teste de Software 
+>10. Teste de Software 
 >11. Governança e Gestão de Serviços de Software 
 >12. Processos de Qualidade de Software  
 >13. Experiência do Usuário de Software 
@@ -199,6 +200,9 @@
 
 |	Algoritmos e Estruturas de Dados 1	|
 |	--------------------------------------------------------	|
+| Fundamentos de Matemática |
+| Fundamentos da Computação |
+| Fundamentos de Matemática para Computação |
 
 |	Algoritmos e Estruturas de Dados 2	|
 |	--------------------------------------------------------	|
@@ -217,14 +221,22 @@
 | Matemática |
 | Ciências Exatas |
 | Materias de Exatas |
+| Fundamentos da Engenharia |
 
 |	Arquitetura de Computadores	|
 |	--------------------------------------------------------	|
+| Fundamentos da Computação |
 
 |	Arquitetura de Software	|
 |	--------------------------------------------------------	|
 | Manutenção de Software |
 | Manutenção |
+| Economia de Engenharia de Software |
+| Modelos e Métodos de Engenharia de Software |
+| Teste de Software |
+| Construção de Software |
+| Design de Software |
+| Requisitos de Software |
 
 |	Banco de Dados	|
 |	--------------------------------------------------------	|
@@ -243,6 +255,8 @@
 
 |	Computação e Sociedade	|
 |	--------------------------------------------------------	|
+| Prática Profissional de Engenharia de Software |
+| Ética |
 
 |	Construção de Software	|
 |	--------------------------------------------------------	|
@@ -258,9 +272,18 @@
 | Processo de Software |
 | Processo de Engenharia |
 | Processo |
+| Qualidade de Software |
+| Teste de Software |
+| Design de Software |
+| Construção de Software |
 
 |	Design de Software	|
 |	--------------------------------------------------------	|
+| Modelos e Métodos de Engenharia de Software |
+| Teste de Software |
+| Construção de Software |
+| Design de Software |
+| Requisitos de Software |
 
 |	Domínios de Software	|
 |	--------------------------------------------------------	|
@@ -289,6 +312,9 @@
 | Processo de Software |
 | Processo de Engenharia |
 | Processo |
+| Construção de Software |
+| Economia de Engenharia de Software |
+| Fundamentos da Engenharia |
 
 |	Engenharia de Software	|
 |	--------------------------------------------------------	|
@@ -304,6 +330,14 @@
 | Processo de Software |
 | Processo de Engenharia |
 | Processo |
+| Requisitos de Software |
+| Design de Software |
+| Construção de Software |
+| Teste de Software |
+| Modelos e Métodos de Engenharia de Software |
+| Qualidade de Software |
+| Prática Profissional de Engenharia de Software |
+| Economia de Engenharia de Software |
 
 |	Experiência do Usuário de Software	|
 |	--------------------------------------------------------	|
