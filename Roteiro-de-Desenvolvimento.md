@@ -157,14 +157,33 @@
 >13. Experiência do Usuário de Software 
 >14. Pratica em Engenharia de Software 
   
-  
 * Prática Profissional de Engenharia de Software  
-  
+>01. Computação e Sociedade  
+>02. Engenharia de Software  
+>03. Interação Humano-Computador  
+>04. Projeto de Software ****  
+>05. Introdução à Língua Brasileira de Sinais  
+>06. Modelagem de Software ****  
+>07. Gerência de Projeto de Software  
+>08. Requisitos de Software  
+>09. Prática em Engenharia de Software  
   
 * Economia de Engenharia de Software  
-  
+>01. Engenharia de Software  
+>02. Modelagem de Software ****  
+>03. Engenharia de Sistemas  
+>04. Arquitetura de Software ***  
+>05. Requisitos de Software  
+>06. Governança e Gestão de Serviços de Software  
+>07. Mercado e Economia de Software  
+>08. Prática em Engenharia de Software  
   
 * Fundamentos da Engenharia  
+>01. Probabilidade e Estatística A  
+>02. Análise e Projeto de Algoritmos  
+>03. Pesquisa Operacional ****  
+>04. Engenharia de Sistemas  
+>05. Prática em Engenharia de Software  
   
   
 # Dicionario de Busca
