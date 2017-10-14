@@ -499,11 +499,10 @@
 | Ciências Exatas |
 | Materias de Exatas |
 | Fundamentos da Engenharia |
-*****
-| Processo de Engenharia de Software |
-| Processo de Software |
-| Processo de Engenharia |
-| Processo | *****
+| Processo de Engenharia de Software ............ |
+| Processo de Software ............. |
+| Processo de Engenharia ............ |
+| Processo ............... | 
 
 |	Processos de Qualidade de Software	|
 |	--------------------------------------------------------	|
