@@ -514,16 +514,15 @@
 | Configuração de Software |
 | Controle de Versão |
 | Qualidade de Software |
-*****
-| Gerencia de Engenharia de Software |
-| Gestão de Engenharia de Software | ****
+| Gerencia de Engenharia de Software ........... | 
+| Gestão de Engenharia de Software .............. |
 
 |	Processos de Software	|
 |	--------------------------------------------------------	|
-| Gerencia de Configuração de Software | *****
-| Gerencia de Configuração | ****
-| Configuração de Software | ****
-| Controle de Versão | *****
+| Gerencia de Configuração de Software .......... | 
+| Gerencia de Configuração ............ | 
+| Configuração de Software .......... | 
+| Controle de Versão .......... | 
 | Gerencia de Engenharia de Software |
 | Gestão de Engenharia de Software |
 | Processo de Engenharia de Software |
