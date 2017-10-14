@@ -137,7 +137,7 @@
 >04. Projeto de Software 
 >05. Modelagem de Software
 >06. Engenharia de Sistema  
->07.Design de Software 
+>07. Design de Software 
 >08. Arquitetura de Software
 >09. Requisitos de Software
 >10. Teste de Software
@@ -351,6 +351,8 @@
 | Processo de Software |
 | Processo de Engenharia |
 | Processo |
+| Requisitos de Software |
+| Qualidade de Software |
 
 |	Fundamentos de Matemática para Computação	|
 |	--------------------------------------------------------	|
@@ -373,6 +375,9 @@
 | Processo de Software |
 | Processo de Engenharia |
 | Processo |
+| Modelos e Métodos de Engenharia de Software |
+| Qualidade de Software |
+| Prática Profissional de Engenharia de Software |
 
 |	Governança e Gestão de Serviços de Software	|
 |	--------------------------------------------------------	|
@@ -384,21 +389,26 @@
 | Processo de Software |
 | Processo de Engenharia |
 | Processo |
+| Requisitos de Software |
+| Qualidade de Software |
+| Economia de Engenharia de Software |
 
 |	Interação Humano-Computador	|
 |	--------------------------------------------------------	|
-| Fundamentos de Matemática |
-| Fundamentos de Matemática para Computação |
-| Matemática Computacional |
-| Matemática |
-| Ciências Exatas |
-| Materias de Exatas |
+| Requisitos de Software |
+| Design de Software |
+| Qualidade de Software |
+| Prática Profissional de Engenharia de Software |
 
 |	Introdução à Língua Brasileira de Sinais	|
 |	--------------------------------------------------------	|
+| Prática Profissional de Engenharia de Software |
 
 |	Introdução à Programação	|
 |	--------------------------------------------------------	|
+| Construção de Software |
+| Fundamentos de Computação |
+| Fundamentos de Matemática para Computação |
 
 |	Linguagens e Paradigmas de Programação	|
 |	--------------------------------------------------------	|
@@ -430,6 +440,8 @@
 
 |	Mercado e Economia de Software	|
 |	--------------------------------------------------------	|
+| Economia de Engenharia de Software |
+| Mercado e Economia de Software |
 
 |	Metodologia e Experimentação em Engenharia de Software	|
 |	--------------------------------------------------------	|
@@ -438,14 +450,24 @@
 |	--------------------------------------------------------	|
 | Manutenção de Software |
 | Manutenção |
+| Requisitos de Software |
+| Design de Software |
+| Construção de Software |
+| Teste de Software |
+| Modelos e Métodos de Engenharia de Software |
+| Qualidade de Software |
+| Prática Profissional de Engenharia de Software |
+| Economia de Engenharia de Software |
 
 |	Padrões de Arquitetura de Software	|
 |	--------------------------------------------------------	|
 | Manutenção de Software |
 | Manutenção |
+| Design de Software |
 
 |	Pesquisa Operacional	|
 |	--------------------------------------------------------	|
+| Fundamentos da Engenharia |
 
 |	Prática em Engenharia de Software	|
 |	--------------------------------------------------------	|
@@ -457,6 +479,16 @@
 | Controle de Versão |
 | Gerencia de Engenharia de Software |
 | Gestão de Engenharia de Software |
+| Requisitos de Software |
+| Design de Software |
+| Construção de Software |
+| Teste de Software |
+| Processo de Engenharia de Software |
+| Modelos e Métodos de Engenharia de Software |
+| Qualidade de Software |
+| Prática Profissional de Engenharia de Software |
+| Economia de Engenharia de Software |
+| Fundamentos da Engenharia |
 
 |	Probabilidade e Estatística A	|
 |	--------------------------------------------------------	|
@@ -466,10 +498,12 @@
 | Matemática |
 | Ciências Exatas |
 | Materias de Exatas |
+| Fundamentos da Engenharia |
+*****
 | Processo de Engenharia de Software |
 | Processo de Software |
 | Processo de Engenharia |
-| Processo |
+| Processo | *****
 
 |	Processos de Qualidade de Software	|
 |	--------------------------------------------------------	|
@@ -479,15 +513,17 @@
 | Gerencia de Configuração |
 | Configuração de Software |
 | Controle de Versão |
+| Qualidade de Software |
+*****
 | Gerencia de Engenharia de Software |
-| Gestão de Engenharia de Software |
+| Gestão de Engenharia de Software | ****
 
 |	Processos de Software	|
 |	--------------------------------------------------------	|
-| Gerencia de Configuração de Software |
-| Gerencia de Configuração |
-| Configuração de Software |
-| Controle de Versão |
+| Gerencia de Configuração de Software | *****
+| Gerencia de Configuração | ****
+| Configuração de Software | ****
+| Controle de Versão | *****
 | Gerencia de Engenharia de Software |
 | Gestão de Engenharia de Software |
 | Processo de Engenharia de Software |
@@ -499,10 +535,19 @@
 |	--------------------------------------------------------	|
 | Manutenção de Software |
 | Manutenção |
-
+| Fundamentos de Computação |
+| Construção de Software |
 
 |	Projeto de Software	|
 |	--------------------------------------------------------	|
+| Requisitos de Software |
+| Design de Software |
+| Construção de Software |
+| Teste de Software |
+| Manutenção de Software |
+| Manutenção |
+| Modelos e Métodos de Engenharia de Software |
+| Prática Profissional de Engenharia de Software |
 
 |	Redes de Computadores	|
 |	--------------------------------------------------------	|
