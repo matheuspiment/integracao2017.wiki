@@ -584,10 +584,13 @@
 | Funcionalidades do Software |
 | qualidades do Software |
 | condição |
-
-
-
 | Teste de Software |
+|testar software|
+|investigar|
+|investigar software|
+| estimular|
+| estimular software|
+
 | Modelos e Métodos de Engenharia de Software |
 |Qualidade de Software|
 
