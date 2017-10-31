@@ -572,7 +572,10 @@
 
 |	Testes de Software	|
 |	--------------------------------------------------------	|
-
+|	Requisitos de Software	|
+| Teste de Software |
+| Modelos e Métodos de Engenharia de Software |
+| Qualidade de Software |
 
 # Definir Paginas e Conteúdos
 
