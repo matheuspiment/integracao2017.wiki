@@ -572,10 +572,24 @@
 
 |	Testes de Software	|
 |	--------------------------------------------------------	|
-|	Requisitos de Software	|
+| Requisitos de Software|
+| necessidade |
+| necessidades do usuário|
+|engenharia de requisitos |
+|análise de requisitos|
+| características |
+| características de requisitos |
+| Qualidade de Software |
+| exigências|
+| Funcionalidades do Software |
+| qualidades do Software |
+| condição |
+
+
+
 | Teste de Software |
 | Modelos e Métodos de Engenharia de Software |
-| Qualidade de Software |
+|Qualidade de Software|
 
 # Definir Paginas e Conteúdos
 
