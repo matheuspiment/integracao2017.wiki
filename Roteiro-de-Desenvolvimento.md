@@ -622,9 +622,9 @@
 **Mensagem de apresentação:**  
 O curso de Bacharelado em Engenharia de Software (BES) é oferecido pelo Instituto de Informática (INF) da Universidade Federal de Goiás (UFG).
 
-A bacharela ou o bacharel em Engenharia de Software é capaz de efetivamente contrubuir com equipes na produção de modelos abstratos de software e realizá-loa por meio de código de qualidade. Essa contribuição é pautada por postura profissional e conduta ética.
+A bacharela ou o bacharel em Engenharia de Software é capaz de efetivamente contribuir com equipes na produção de modelos abstratos de software e realizá-loa por meio de código de qualidade. Essa contribuição é pautada por postura profissional e conduta ética.
 
-Ficou intereçado? Para mais informações, conheça o Projeto Pedagógico do Curso (PPC):
+Ficou interessado? Para mais informações, conheça o Projeto Pedagógico do Curso (PPC):
 
 >Saiba mais   e    Downloads
 
