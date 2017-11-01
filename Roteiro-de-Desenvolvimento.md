@@ -563,12 +563,28 @@
 
 |	Software Concorrente e Distribuído	|
 |	--------------------------------------------------------	|
-
+| Design de Software | 
+| Arquitetura de Software |
+| arquitetura |
+| Construção de Software | 
+| codificação de software |
+|codificação|
 |	Software para Persistência de Dados	|
 |	--------------------------------------------------------	|
+| Design de Software | 
+| Arquitetura de Software |
+| Banco de dados |
+| Sistema gerenciador de banco de dados |
+| SGBD |
 
 |	Software para Sistemas Ubíquos	|
 |	--------------------------------------------------------	|
+| Design de Software |
+| arquitetura do software |
+| Construção de Software |
+|codificação|
+| auto validação |
+| auto teste|
 
 |	Testes de Software	|
 |	--------------------------------------------------------	|
@@ -579,15 +595,12 @@
 | características de requisitos |
 | Funcionalidades do Software |
 | condição |
-
 | Teste de Software |
 |investigar software|
 | estimular software|
 | controle de qualidade|
-
 | Modelos e Métodos de Engenharia de Software |
 | Boas Práticas |
-
 |Qualidade de Software|
 | características desejadas |
 
