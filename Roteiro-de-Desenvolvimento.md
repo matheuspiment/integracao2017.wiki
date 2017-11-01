@@ -561,6 +561,7 @@
 |	Sistemas Operacionais	|
 |	--------------------------------------------------------	|
 
+
 |	Software Concorrente e Distribuído	|
 |	--------------------------------------------------------	|
 | Design de Software | 
@@ -569,6 +570,7 @@
 | Construção de Software | 
 | codificação de software |
 |codificação|
+
 |	Software para Persistência de Dados	|
 |	--------------------------------------------------------	|
 | Design de Software | 
