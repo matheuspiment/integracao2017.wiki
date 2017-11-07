@@ -241,6 +241,7 @@
 |	Banco de Dados	|
 |	--------------------------------------------------------	|
 
+
 |	Cálculo 1 A	|
 |	--------------------------------------------------------	|
 | Fundamentos de Matemática |
@@ -252,6 +253,9 @@
 
 |	Compiladores	|
 |	--------------------------------------------------------	|
+| Fundamentos de Computação |
+| Construção de Software |
+| Fundamentos da programação de computadores | 
 
 |	Computação e Sociedade	|
 |	--------------------------------------------------------	|
