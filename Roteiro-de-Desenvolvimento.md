@@ -549,17 +549,28 @@
 
 |	Redes de Computadores	|
 |	--------------------------------------------------------	|
+| Fundamentos de Computação |
+| Conhecimento básicos computacional |
+| Conhecimento básicos dos fundamentos de computação |
 
 |	Requisitos de Software	|
 |	--------------------------------------------------------	|
 | Gerencia de Engenharia de Software |
 | Gestão de Engenharia de Software |
+| Engenharia de Requisitos |
 
 |	Sistemas Distribuídos	|
 |	--------------------------------------------------------	|
+| Objetos distribuídos |
+| Design de Software |
+| Arquitetura de Software |
+| Construção de Software |
 
 |	Sistemas Operacionais	|
 |	--------------------------------------------------------	|
+| Software para Sistemas Ubíquos |
+| Computação ubíqua |
+| Sistemas Distribuídos |
 
 
 |	Software Concorrente e Distribuído	|
