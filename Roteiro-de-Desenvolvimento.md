@@ -240,6 +240,7 @@
 
 |	Banco de Dados	|
 |	--------------------------------------------------------	|
+| Fundamentos da Computação |
 
 
 |	Cálculo 1 A	|
