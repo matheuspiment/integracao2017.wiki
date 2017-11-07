@@ -403,7 +403,10 @@
 |	Introdução à Língua Brasileira de Sinais	|
 |	--------------------------------------------------------	|
 | Prática Profissional de Engenharia de Software |
-
+|Requisitos de Software |
+| Interação homem computador|
+| Qualidade de Software |
+| Usabilidade |
 |	Introdução à Programação	|
 |	--------------------------------------------------------	|
 | Construção de Software |
@@ -445,7 +448,13 @@
 
 |	Metodologia e Experimentação em Engenharia de Software	|
 |	--------------------------------------------------------	|
-
+| Fundamentos de Computação |
+| Fundamentos da programação de computadores |
+| Fundamentos Matemáticos |
+|Fundamentos da Matemática |
+| Modelos e Métodos de Engenharia de Software |
+| Processo de Software|
+| processos e métodos de Engenharia de Software |
 |	Modelagem de Software	|
 |	--------------------------------------------------------	|
 | Manutenção de Software |
@@ -468,6 +477,8 @@
 |	Pesquisa Operacional	|
 |	--------------------------------------------------------	|
 | Fundamentos da Engenharia |
+| Fundamentos Matemáticos |
+| Fundamentos de Computação |
 
 |	Prática em Engenharia de Software	|
 |	--------------------------------------------------------	|
