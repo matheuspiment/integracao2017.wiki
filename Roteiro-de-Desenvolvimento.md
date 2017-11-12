@@ -261,7 +261,6 @@
 |	Computação e Sociedade	|
 |	--------------------------------------------------------	|
 | Prática Profissional de Engenharia de Software |
-| Fundamentos de Computação |
 | Ética |
 
 |	Construção de Software	|
